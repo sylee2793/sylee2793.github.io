@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta name="description" content="Notes on molecular biology — condensates, cell volume, CRISPR screening. Written for two audiences: one plain, one deep."/>
+<meta name="description" content="Weekly notes on molecular and cell biology: one recent paper worth reading, and the background you need to read it."/>
 <title>Blog — Seon Yong Lee</title>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -92,8 +92,8 @@ tailwind.config = {
       <h1 class="font-newsreader text-6xl md:text-7xl font-bold tracking-tighter leading-none text-primary">Blog</h1>
       <div class="w-12 h-px bg-outline-variant/30"></div>
       <p class="font-body text-lg text-on-surface-variant leading-relaxed">
-        Two series on the same molecular biology, pitched at two depths. <span class="font-medium text-primary">Explainer</span> is for anyone curious.
-        <span class="font-medium text-primary">Deep Dive</span> assumes you work in the field and wants the mechanism, the caveats, and what is still unresolved.
+        Two posts a week, and they go together. <span class="font-medium text-primary">Journal Club</span> takes one recent paper — Cell, Nature, Science, their sister journals, or a preprint worth the attention — and works through what it actually shows.
+        <span class="font-medium text-primary">Fundamentals</span> covers the textbook biology you need to read that paper properly.
       </p>
     </div>
   </section>
@@ -104,8 +104,8 @@ tailwind.config = {
       <div class="flex flex-wrap items-center gap-3">
         <span class="font-inter text-[10px] tracking-widest uppercase text-secondary/60 mr-1">Series</span>
         <button data-group="series" data-value="all" class="filter-btn is-active px-4 py-2 rounded-full font-inter text-xs tracking-wide transition-colors">All</button>
-        <button data-group="series" data-value="Explainer" class="filter-btn px-4 py-2 rounded-full font-inter text-xs tracking-wide transition-colors">Explainer</button>
-        <button data-group="series" data-value="Deep Dive" class="filter-btn px-4 py-2 rounded-full font-inter text-xs tracking-wide transition-colors">Deep Dive</button>
+        <button data-group="series" data-value="Journal Club" class="filter-btn px-4 py-2 rounded-full font-inter text-xs tracking-wide transition-colors">Journal Club</button>
+        <button data-group="series" data-value="Fundamentals" class="filter-btn px-4 py-2 rounded-full font-inter text-xs tracking-wide transition-colors">Fundamentals</button>
       </div>
       <div class="hidden md:block w-px h-6 bg-outline-variant/40"></div>
       <div class="flex flex-wrap items-center gap-3">
@@ -129,8 +129,8 @@ tailwind.config = {
 
 <script>
 const SERIES_STYLE = {
-  "Explainer": { bg: "#cfe6f2", fg: "#1f4a5c" },
-  "Deep Dive": { bg: "#e0e0ff", fg: "#000767" }
+  "Journal Club": { bg: "#e0e0ff", fg: "#000767" },
+  "Fundamentals": { bg: "#cfe6f2", fg: "#1f4a5c" }
 };
 const LANG_LABEL = { en: "EN", ko: "KO" };
 let POSTS = [];
