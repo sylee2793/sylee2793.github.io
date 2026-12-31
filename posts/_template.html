@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html class="light" lang="POST_LANG">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="description" content="POST_SUMMARY"/>
+<title>POST_TITLE — Seon Yong Lee</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,700;1,6..72,400;1,6..72,700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+tailwind.config = {
+  darkMode: "class",
+  theme: { extend: {
+    colors: {
+      "primary": "#000666", "on-secondary-container": "#526772", "surface-container": "#efecf5",
+      "primary-fixed": "#e0e0ff", "on-primary-fixed": "#000767", "surface-container-lowest": "#ffffff",
+      "on-surface-variant": "#454652", "on-surface": "#1b1b21", "surface-container-low": "#f5f2fb",
+      "outline-variant": "#c6c5d4", "surface": "#fbf8ff", "primary-container": "#1a237e",
+      "surface-container-high": "#eae7ef", "outline": "#767683", "secondary": "#4c616c",
+      "secondary-container": "#cfe6f2", "on-primary": "#ffffff", "tertiary-fixed": "#ffdbd0",
+    },
+    fontFamily: { "headline": ["Newsreader","serif"], "body": ["Inter","sans-serif"], "label": ["Inter","sans-serif"] },
+    borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+  } },
+}
+</script>
+<style>
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+  .font-newsreader { font-family: 'Newsreader', serif; }
+  .prose-sy h2 { font-family: 'Newsreader', serif; font-weight: 700; font-size: 1.875rem; color: #000666; margin-top: 3rem; margin-bottom: 1rem; line-height: 1.2; }
+  .prose-sy h3 { font-family: 'Inter', sans-serif; font-weight: 600; font-size: 1.125rem; color: #1b1b21; margin-top: 2rem; margin-bottom: .75rem; }
+  .prose-sy p { font-size: 1.0625rem; line-height: 1.85; color: #454652; margin-bottom: 1.4rem; }
+  .prose-sy ul, .prose-sy ol { margin: 0 0 1.4rem 1.25rem; color: #454652; line-height: 1.85; }
+  .prose-sy li { margin-bottom: .5rem; }
+  .prose-sy a { color: #1a237e; text-decoration: underline; text-underline-offset: 3px; }
+  .prose-sy strong { color: #1b1b21; font-weight: 600; }
+  .prose-sy blockquote { border-left: 3px solid #ffdbd0; padding-left: 1.25rem; margin: 2rem 0; font-family: 'Newsreader', serif; font-style: italic; font-size: 1.25rem; color: #000666; }
+  .prose-sy code { background: #efecf5; padding: .1rem .35rem; border-radius: .25rem; font-size: .9em; }
+  .prose-sy figure { margin: 2.5rem 0; }
+  .prose-sy figcaption { font-family: 'Inter', sans-serif; font-size: .8125rem; color: #767683; margin-top: .75rem; }
+  .prose-sy hr { border: 0; border-top: 1px solid #c6c5d4; opacity: .4; margin: 3rem 0; }
+</style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl border-none">
+  <div class="flex justify-between items-center max-w-7xl mx-auto px-8 h-20">
+    <a href="../index.html" class="font-newsreader font-bold text-2xl tracking-tighter text-indigo-900 no-underline">Seon Yong Lee</a>
+    <div class="hidden md:flex items-center gap-8">
+      <a class="text-slate-600 hover:text-indigo-700 transition-colors" href="../index.html">Home</a>
+      <a class="text-slate-600 hover:text-indigo-700 transition-colors" href="../experience.html">Experience</a>
+      <a class="text-slate-600 hover:text-indigo-700 transition-colors" href="../research.html">Research</a>
+      <a class="text-indigo-900 border-b-2 border-indigo-900 pb-1 font-semibold" href="../blog.html">Blog</a>
+    </div>
+  </div>
+</nav>
+
+<main class="pt-20">
+  <article class="max-w-3xl mx-auto px-8 py-24">
+
+    <a href="../blog.html" class="font-inter text-xs tracking-widest uppercase text-secondary/70 hover:text-indigo-700 transition-colors no-underline inline-flex items-center gap-1 mb-10">
+      <span class="material-symbols-outlined" style="font-size:14px;">arrow_back</span> Blog
+    </a>
+
+    <header class="space-y-6 mb-16">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center px-3 py-1 rounded-full text-[10px] font-semibold tracking-wide" style="background-color:SERIES_BG; color:SERIES_FG;">POST_SERIES</span>
+        <span class="inline-flex items-center px-2 py-1 rounded-full text-[10px] font-medium tracking-wide border border-outline-variant/40 text-secondary/70">POST_LANG_LABEL</span>
+      </div>
+      <h1 class="font-newsreader text-5xl md:text-6xl font-bold tracking-tighter leading-[1.05] text-primary">POST_TITLE</h1>
+      <p class="font-newsreader italic text-xl text-secondary leading-relaxed">POST_SUMMARY</p>
+      <div class="w-12 h-px bg-outline-variant/30"></div>
+      <p class="font-inter text-xs tracking-widest uppercase text-secondary/60">POST_DATE · POST_READING_TIME</p>
+    </header>
+
+    <div class="prose-sy">
+      POST_BODY
+    </div>
+
+    <hr class="mt-20 mb-8 border-0 border-t border-outline-variant/30"/>
+    <p class="font-inter text-xs text-secondary/60 leading-relaxed">
+      CONTACT_LINE
+    </p>
+
+  </article>
+</main>
+
+<footer class="w-full py-12 border-t border-slate-100 bg-surface">
+  <div class="flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto px-8 gap-6">
+    <div class="font-inter text-xs tracking-widest uppercase opacity-70 text-indigo-900">© 2026 Seon Yong Lee. Postdoctoral Researcher, SickKids.</div>
+    <div class="flex gap-8">
+      <a class="font-inter text-xs tracking-widest uppercase text-slate-400 hover:text-indigo-600 transition-colors" href="https://www.linkedin.com/in/seon-yong-lee-4a7b36243/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a class="font-inter text-xs tracking-widest uppercase text-slate-400 hover:text-indigo-600 transition-colors" href="https://scholar.google.ca/citations?hl=en&user=1CzFQ8QAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+      <a class="font-inter text-xs tracking-widest uppercase text-slate-400 hover:text-indigo-600 transition-colors" href="https://github.com/sylee2793" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a class="font-inter text-xs tracking-widest uppercase text-slate-400 hover:text-indigo-600 transition-colors" href="mailto:sylee2793@gmail.com">Email</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

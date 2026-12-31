@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="description" content="There is no ruler inside a cell. There is only crowding — and crowding turns out to be enough."/>
+<title>How does a cell know how big it is? — Seon Yong Lee</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,700;1,6..72,400;1,6..72,700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+tailwind.config = {
+  darkMode: "class",
+  theme: { extend: {
+    colors: {
+      "primary": "#000666", "on-secondary-container": "#526772", "surface-container": "#efecf5",
+      "primary-fixed": "#e0e0ff", "on-primary-fixed": "#000767", "surface-container-lowest": "#ffffff",
+      "on-surface-variant": "#454652", "on-surface": "#1b1b21", "surface-container-low": "#f5f2fb",
+      "outline-variant": "#c6c5d4", "surface": "#fbf8ff", "primary-container": "#1a237e",
+      "surface-container-high": "#eae7ef", "outline": "#767683", "secondary": "#4c616c",
+      "secondary-container": "#cfe6f2", "on-primary": "#ffffff", "tertiary-fixed": "#ffdbd0",
+    },
+    fontFamily: { "headline": ["Newsreader","serif"], "body": ["Inter","sans-serif"], "label": ["Inter","sans-serif"] },
+    borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+  } },
+}
+</script>
+<style>
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+  .font-newsreader { font-family: 'Newsreader', serif; }
+  .prose-sy h2 { font-family: 'Newsreader', serif; font-weight: 700; font-size: 1.875rem; color: #000666; margin-top: 3rem; margin-bottom: 1rem; line-height: 1.2; }
+  .prose-sy h3 { font-family: 'Inter', sans-serif; font-weight: 600; font-size: 1.125rem; color: #1b1b21; margin-top: 2rem; margin-bottom: .75rem; }
+  .prose-sy p { font-size: 1.0625rem; line-height: 1.85; color: #454652; margin-bottom: 1.4rem; }
+  .prose-sy ul, .prose-sy ol { margin: 0 0 1.4rem 1.25rem; color: #454652; line-height: 1.85; }
+  .prose-sy li { margin-bottom: .5rem; }
+  .prose-sy a { color: #1a237e; text-decoration: underline; text-underline-offset: 3px; }
+  .prose-sy strong { color: #1b1b21; font-weight: 600; }
+  .prose-sy blockquote { border-left: 3px solid #ffdbd0; padding-left: 1.25rem; margin: 2rem 0; font-family: 'Newsreader', serif; font-style: italic; font-size: 1.25rem; color: #000666; }
+  .prose-sy code { background: #efecf5; padding: .1rem .35rem; border-radius: .25rem; font-size: .9em; }
+  .prose-sy figure { margin: 2.5rem 0; }
+  .prose-sy figcaption { font-family: 'Inter', sans-serif; font-size: .8125rem; color: #767683; margin-top: .75rem; }
+  .prose-sy hr { border: 0; border-top: 1px solid #c6c5d4; opacity: .4; margin: 3rem 0; }
+</style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl border-none">
+  <div class="flex justify-between items-center max-w-7xl mx-auto px-8 h-20">
+    <a href="../index.html" class="font-newsreader font-bold text-2xl tracking-tighter text-indigo-900 no-underline">Seon Yong Lee</a>
+    <div class="hidden md:flex items-center gap-8">
+      <a class="text-slate-600 hover:text-indigo-700 transition-colors" href="../index.html">Home</a>
+      <a class="text-slate-600 hover:text-indigo-700 transition-colors" href="../experience.html">Experience</a>
+      <a class="text-slate-600 hover:text-indigo-700 transition-colors" href="../research.html">Research</a>
+      <a class="text-indigo-900 border-b-2 border-indigo-900 pb-1 font-semibold" href="../blog.html">Blog</a>
+    </div>
+  </div>
+</nav>
+
+<main class="pt-20">
+  <article class="max-w-3xl mx-auto px-8 py-24">
+
+    <a href="../blog.html" class="font-inter text-xs tracking-widest uppercase text-secondary/70 hover:text-indigo-700 transition-colors no-underline inline-flex items-center gap-1 mb-10">
+      <span class="material-symbols-outlined" style="font-size:14px;">arrow_back</span> Blog
+    </a>
+
+    <header class="space-y-6 mb-16">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center px-3 py-1 rounded-full text-[10px] font-semibold tracking-wide" style="background-color:#cfe6f2; color:#1f4a5c;">Fundamentals</span>
+        <span class="inline-flex items-center px-2 py-1 rounded-full text-[10px] font-medium tracking-wide border border-outline-variant/40 text-secondary/70">EN</span>
+      </div>
+      <h1 class="font-newsreader text-5xl md:text-6xl font-bold tracking-tighter leading-[1.05] text-primary">How does a cell know how big it is?</h1>
+      <p class="font-newsreader italic text-xl text-secondary leading-relaxed">There is no ruler inside a cell. There is only crowding — and crowding turns out to be enough.</p>
+      <div class="w-12 h-px bg-outline-variant/30"></div>
+      <p class="font-inter text-xs tracking-widest uppercase text-secondary/60">31 December 2026 · 6 min read</p>
+    </header>
+
+    <div class="prose-sy">
+      
+      <p>Think of a cell as a water balloon. Let too much water in and it bursts; let too much out and it shrivels. Cells really do face this problem — the osmolarity of their surroundings shifts, water follows, and a cell can lose or gain a sizeable fraction of its volume in seconds. They correct for it almost immediately.</p>
+
+      <p>Which raises a question that sounds trivial until you try to answer it. <strong>How does a cell know whether it has just swollen or shrunk?</strong></p>
+
+      <p>There is no ruler inside. No tape measure, no scale, nothing looking in from outside. And yet the response begins within seconds.</p>
+
+      <h2>Shrink the room, not the crowd</h2>
+
+      <p>The trick turns out to be indirect. When water leaves a cell, the <em>number</em> of protein molecules inside does not change — only the volume holding them does. So the proteins end up closer together. It is not that more passengers boarded the train; the carriage got smaller. Either way, it is crowded.</p>
+
+      <p>Biologists call this <strong>macromolecular crowding</strong>, and it is the quantity cells actually measure. Volume is awkward to sense directly. Concentration is not: concentration changes chemistry, and chemistry is something a protein can respond to.</p>
+
+      <blockquote>A cell does not measure its size. It notices how crowded it has become.</blockquote>
+
+      <h2>Crowded enough, and things condense</h2>
+
+      <p>Some proteins have a useful property: above a threshold concentration, they stop staying dissolved and instead coalesce into droplets. Not membrane-bound compartments — just dense droplets, the way oil separates out of water. These are <strong>biomolecular condensates</strong>.</p>
+
+      <p>Now the pieces fit together. The cell shrinks, the interior crowds, a concentration threshold is crossed, and certain proteins condense into droplets. <strong>The appearance of the droplet is itself the signal.</strong> Nothing had to detect the volume change and report it. The physics is the measurement.</p>
+
+      <p>This also explains the speed. A dedicated sensor protein would need to change shape, recruit partners, pass a signal along. Phase separation needs none of that. It happens because the thermodynamics changed.</p>
+
+      <h2>What is in the droplet</h2>
+
+      <p>The droplets I work on are built from three gene families — <strong>TSC22D, WNK, and NRBP</strong> — which we abbreviate TWN.</p>
+
+      <p>WNK is the kinase of the group: an enzyme that attaches phosphate groups to other proteins and, in doing so, flips them on. When WNK concentrates inside these droplets and becomes active, the signal runs out to ion transporters at the cell membrane, which pull solutes — and therefore water — back in. The cell recovers its volume.</p>
+
+      <p>And then the system shuts itself off. Volume returns, crowding falls back below the threshold, the droplets dissolve, and the signal stops. Sensor, responder, and off-switch are the same object. Nothing has to remember to stop.</p>
+
+      <h2>Why this matters for cancer</h2>
+
+      <p>Volume control sounds like housekeeping, but it is entangled with almost everything a cell does mechanically. Squeezing through a narrow gap in tissue requires shedding volume. Dividing requires reaching and sensing an appropriate size. Glioblastoma cells are lethal largely because they infiltrate brain tissue rather than staying put as a mass — and infiltration is, in part, a volume problem.</p>
+
+      <p>So the obvious question is what happens if you block the droplets from forming in the first place. That is roughly where the work sits now, and it is harder than it sounds: showing that a condensate <em>correlates</em> with a signalling event is straightforward, while showing that the condensate <em>causes</em> it is not. Most of the experimental effort goes into telling those two apart.</p>
+
+      <hr/>
+
+      <h3>Further reading</h3>
+      <ul>
+        <li>Lee et al., <em>Cell Reports</em> (2024). The TSC22D, WNK, and NRBP gene families exhibit functional buffering and evolved with Metazoa for cell volume regulation. <a href="https://doi.org/10.1016/j.celrep.2024.114417" target="_blank" rel="noopener noreferrer">doi:10.1016/j.celrep.2024.114417</a></li>
+      </ul>
+
+      <p class="text-sm"><em>This is a Fundamentals post. The Journal Club companion, on a specific paper about condensate-driven signalling, follows separately.</em></p>
+
+    </div>
+
+    <hr class="mt-20 mb-8 border-0 border-t border-outline-variant/30"/>
+    <p class="font-inter text-xs text-secondary/60 leading-relaxed">
+      Corrections and questions are welcome at <a href="mailto:sylee2793@gmail.com" class="text-indigo-700">sylee2793@gmail.com</a>.
+    </p>
+
+  </article>
+</main>
+
+<footer class="w-full py-12 border-t border-slate-100 bg-surface">
+  <div class="flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto px-8 gap-6">
+    <div class="font-inter text-xs tracking-widest uppercase opacity-70 text-indigo-900">© 2026 Seon Yong Lee. Postdoctoral Researcher, SickKids.</div>
+    <div class="flex gap-8">
+      <a class="font-inter text-xs tracking-widest uppercase text-slate-400 hover:text-indigo-600 transition-colors" href="https://www.linkedin.com/in/seon-yong-lee-4a7b36243/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a class="font-inter text-xs tracking-widest uppercase text-slate-400 hover:text-indigo-600 transition-colors" href="https://scholar.google.ca/citations?hl=en&user=1CzFQ8QAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+      <a class="font-inter text-xs tracking-widest uppercase text-slate-400 hover:text-indigo-600 transition-colors" href="https://github.com/sylee2793" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a class="font-inter text-xs tracking-widest uppercase text-slate-400 hover:text-indigo-600 transition-colors" href="mailto:sylee2793@gmail.com">Email</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

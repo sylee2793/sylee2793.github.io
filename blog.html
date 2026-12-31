@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="description" content="Weekly notes on molecular and cell biology: one recent paper worth reading, and the background you need to read it."/>
+<title>Blog — Seon Yong Lee</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,700;1,6..72,400;1,6..72,700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        "primary": "#000666",
+        "surface-container-highest": "#e4e1ea",
+        "on-tertiary": "#ffffff",
+        "on-secondary-container": "#526772",
+        "surface-bright": "#fbf8ff",
+        "on-background": "#1b1b21",
+        "surface-container": "#efecf5",
+        "primary-fixed": "#e0e0ff",
+        "on-primary-fixed": "#000767",
+        "surface-container-lowest": "#ffffff",
+        "on-surface-variant": "#454652",
+        "surface-variant": "#e4e1ea",
+        "on-surface": "#1b1b21",
+        "inverse-surface": "#303036",
+        "surface-dim": "#dbd9e1",
+        "surface-container-low": "#f5f2fb",
+        "outline-variant": "#c6c5d4",
+        "surface-tint": "#4c56af",
+        "inverse-primary": "#bdc2ff",
+        "primary-fixed-dim": "#bdc2ff",
+        "surface": "#fbf8ff",
+        "on-primary-container": "#8690ee",
+        "primary-container": "#1a237e",
+        "error": "#ba1a1a",
+        "surface-container-high": "#eae7ef",
+        "background": "#fbf8ff",
+        "outline": "#767683",
+        "secondary": "#4c616c",
+        "on-error": "#ffffff",
+        "secondary-container": "#cfe6f2",
+        "tertiary": "#380b00",
+        "error-container": "#ffdad6",
+        "on-secondary": "#ffffff",
+        "on-primary": "#ffffff",
+        "tertiary-fixed": "#ffdbd0",
+      },
+      fontFamily: {
+        "headline": ["Newsreader", "serif"],
+        "body": ["Inter", "sans-serif"],
+        "label": ["Inter", "sans-serif"]
+      },
+      borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+    },
+  },
+}
+</script>
+<style>
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+  .font-newsreader { font-family: 'Newsreader', serif; }
+  .font-inter { font-family: 'Inter', sans-serif; }
+</style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl border-none">
+  <div class="flex justify-between items-center max-w-7xl mx-auto px-8 h-20">
+    <a href="index.html" class="font-newsreader font-bold text-2xl tracking-tighter text-indigo-900 no-underline">Seon Yong Lee</a>
+    <div class="hidden md:flex items-center gap-8">
+      <a class="text-slate-600 hover:text-indigo-700 transition-colors" href="index.html">Home</a>
+      <a class="text-slate-600 hover:text-indigo-700 transition-colors" href="experience.html">Experience</a>
+      <a class="text-slate-600 hover:text-indigo-700 transition-colors" href="research.html">Research</a>
+      <a class="text-indigo-900 border-b-2 border-indigo-900 pb-1 font-semibold" href="blog.html">Blog</a>
+    </div>
+  </div>
+</nav>
+
+<main class="pt-20">
+
+  <!-- Header -->
+  <section class="max-w-7xl mx-auto px-8 pt-24 pb-12">
+    <div class="max-w-3xl space-y-6">
+      <span class="font-inter text-xs tracking-widest uppercase opacity-70 block">Writing</span>
+      <h1 class="font-newsreader text-6xl md:text-7xl font-bold tracking-tighter leading-none text-primary">Blog</h1>
+      <div class="w-12 h-px bg-outline-variant/30"></div>
+      <p class="font-body text-lg text-on-surface-variant leading-relaxed">
+        Two posts a week, and they go together. <span class="font-medium text-primary">Journal Club</span> takes one recent paper — Cell, Nature, Science, their sister journals, or a preprint worth the attention — and works through what it actually shows.
+        <span class="font-medium text-primary">Fundamentals</span> covers the textbook biology you need to read that paper properly.
+      </p>
+    </div>
+  </section>
+
+  <!-- Filters -->
+  <section class="max-w-7xl mx-auto px-8 pb-12">
+    <div class="flex flex-wrap items-center gap-x-6 gap-y-4" id="filters">
+      <div class="flex flex-wrap items-center gap-3">
+        <span class="font-inter text-[10px] tracking-widest uppercase text-secondary/60 mr-1">Series</span>
+        <button data-group="series" data-value="all" class="filter-btn is-active px-4 py-2 rounded-full font-inter text-xs tracking-wide transition-colors">All</button>
+        <button data-group="series" data-value="Journal Club" class="filter-btn px-4 py-2 rounded-full font-inter text-xs tracking-wide transition-colors">Journal Club</button>
+        <button data-group="series" data-value="Fundamentals" class="filter-btn px-4 py-2 rounded-full font-inter text-xs tracking-wide transition-colors">Fundamentals</button>
+      </div>
+      <div class="hidden md:block w-px h-6 bg-outline-variant/40"></div>
+      <div class="flex flex-wrap items-center gap-3">
+        <span class="font-inter text-[10px] tracking-widest uppercase text-secondary/60 mr-1">Language</span>
+        <button data-group="lang" data-value="all" class="filter-btn is-active px-4 py-2 rounded-full font-inter text-xs tracking-wide transition-colors">All</button>
+        <button data-group="lang" data-value="en" class="filter-btn px-4 py-2 rounded-full font-inter text-xs tracking-wide transition-colors">English</button>
+        <button data-group="lang" data-value="ko" class="filter-btn px-4 py-2 rounded-full font-inter text-xs tracking-wide transition-colors">한국어</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Posts -->
+  <section class="bg-surface-container-low py-20 min-h-[40vh]">
+    <div class="max-w-7xl mx-auto px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch" id="post-grid"></div>
+      <p class="font-body text-on-surface-variant" id="post-status">Loading posts…</p>
+    </div>
+  </section>
+
+</main>
+
+<script>
+const SERIES_STYLE = {
+  "Journal Club": { bg: "#e0e0ff", fg: "#000767" },
+  "Fundamentals": { bg: "#cfe6f2", fg: "#1f4a5c" }
+};
+const LANG_LABEL = { en: "EN", ko: "KO" };
+let POSTS = [];
+let active = { series: "all", lang: "all" };
+
+function card(p) {
+  const s = SERIES_STYLE[p.series] || { bg: "#efecf5", fg: "#454652" };
+  const tags = (p.tags || []).map(t =>
+    `<span class="px-2 py-0.5 bg-surface-container text-on-surface-variant text-[10px] rounded uppercase tracking-tighter">${t}</span>`
+  ).join("");
+  const date = new Date(p.date + "T00:00:00").toLocaleDateString("en-GB", { year: "numeric", month: "short", day: "numeric" });
+  const lang = LANG_LABEL[p.lang] || "EN";
+  return `
+  <a href="${p.url}" class="bg-surface-container-lowest p-8 rounded-xl shadow-sm hover:translate-y-[-4px] transition-transform duration-300 group block no-underline h-full">
+    <div class="flex justify-between items-start mb-5">
+      <span class="font-inter text-[10px] tracking-widest uppercase text-secondary/60">${date}${p.readingTime ? " • " + p.readingTime : ""}</span>
+      <span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors">north_east</span>
+    </div>
+    <div class="mb-4 flex items-center gap-2">
+      <span class="inline-flex items-center px-3 py-1 rounded-full text-[10px] font-semibold tracking-wide" style="background-color:${s.bg}; color:${s.fg};">${p.series}</span>
+      <span class="inline-flex items-center px-2 py-1 rounded-full text-[10px] font-medium tracking-wide border border-outline-variant/40 text-secondary/70">${lang}</span>
+    </div>
+    <h2 class="font-newsreader text-2xl font-bold text-primary mb-4 leading-snug">${p.title}</h2>
+    <p class="font-body text-sm text-on-surface-variant mb-6">${p.summary}</p>
+    <div class="flex flex-wrap gap-2">${tags}</div>
+  </a>`;
+}
+
+function paint() {
+  document.querySelectorAll(".filter-btn").forEach(b => {
+    const on = active[b.dataset.group] === b.dataset.value;
+    b.classList.toggle("is-active", on);
+    b.className = b.className.replace(/\s*(bg-primary-container|text-on-primary|font-semibold|bg-surface-container|text-on-surface-variant|font-medium|hover:bg-surface-container-high)/g, "");
+    b.className += on
+      ? " bg-primary-container text-on-primary font-semibold"
+      : " bg-surface-container text-on-surface-variant font-medium hover:bg-surface-container-high";
+  });
+}
+
+function render() {
+  const grid = document.getElementById("post-grid");
+  const status = document.getElementById("post-status");
+  const list = POSTS.filter(p =>
+    (active.series === "all" || p.series === active.series) &&
+    (active.lang === "all" || (p.lang || "en") === active.lang)
+  );
+  grid.innerHTML = list.map(card).join("");
+  status.textContent = list.length ? "" : "Nothing here yet.";
+  status.style.display = list.length ? "none" : "block";
+  paint();
+}
+
+document.getElementById("filters").addEventListener("click", e => {
+  const btn = e.target.closest(".filter-btn");
+  if (!btn) return;
+  active[btn.dataset.group] = btn.dataset.value;
+  render();
+});
+
+(async () => {
+  const status = document.getElementById("post-status");
+  try {
+    const res = await fetch("posts/posts.json", { cache: "no-store" });
+    if (!res.ok) throw new Error(res.status);
+    POSTS = (await res.json()).sort((a, b) => b.date.localeCompare(a.date));
+    render();
+  } catch (e) {
+    status.textContent = "Could not load posts.json. (Opening this file straight from disk blocks fetch — use a local server or view it on GitHub Pages.)";
+  }
+})();
+</script>
+
+<!-- Footer -->
+<footer class="w-full py-12 border-t border-slate-100 bg-surface">
+  <div class="flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto px-8 gap-6">
+    <div class="font-inter text-xs tracking-widest uppercase opacity-70 text-indigo-900">
+      © 2026 Seon Yong Lee. Postdoctoral Researcher, SickKids.
+    </div>
+    <div class="flex gap-8">
+      <a class="font-inter text-xs tracking-widest uppercase text-slate-400 hover:text-indigo-600 transition-colors" href="https://www.linkedin.com/in/seon-yong-lee-4a7b36243/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a class="font-inter text-xs tracking-widest uppercase text-slate-400 hover:text-indigo-600 transition-colors" href="https://scholar.google.ca/citations?hl=en&user=1CzFQ8QAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+      <a class="font-inter text-xs tracking-widest uppercase text-slate-400 hover:text-indigo-600 transition-colors" href="https://github.com/sylee2793" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a class="font-inter text-xs tracking-widest uppercase text-slate-400 hover:text-indigo-600 transition-colors" href="mailto:sylee2793@gmail.com">Email</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
