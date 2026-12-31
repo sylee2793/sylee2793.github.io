@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="description" content="A new paper says the kidney peptide transporter PepT2 carries intact NAD+ across the plasma membrane. The design is careful. The precedent in this corner of metabolism is not."/>
+<title>Can a cell take up NAD&#43; whole? — Seon Yong Lee</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,700;1,6..72,400;1,6..72,700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+tailwind.config = {
+  darkMode: "class",
+  theme: { extend: {
+    colors: {
+      "primary": "#000666", "on-secondary-container": "#526772", "surface-container": "#efecf5",
+      "primary-fixed": "#e0e0ff", "on-primary-fixed": "#000767", "surface-container-lowest": "#ffffff",
+      "on-surface-variant": "#454652", "on-surface": "#1b1b21", "surface-container-low": "#f5f2fb",
+      "outline-variant": "#c6c5d4", "surface": "#fbf8ff", "primary-container": "#1a237e",
+      "surface-container-high": "#eae7ef", "outline": "#767683", "secondary": "#4c616c",
+      "secondary-container": "#cfe6f2", "on-primary": "#ffffff", "tertiary-fixed": "#ffdbd0",
+    },
+    fontFamily: { "headline": ["Newsreader","serif"], "body": ["Inter","sans-serif"], "label": ["Inter","sans-serif"] },
+    borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+  } },
+}
+</script>
+<style>
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+  .font-newsreader { font-family: 'Newsreader', serif; }
+  .prose-sy h2 { font-family: 'Newsreader', serif; font-weight: 700; font-size: 1.875rem; color: #000666; margin-top: 3rem; margin-bottom: 1rem; line-height: 1.2; }
+  .prose-sy h3 { font-family: 'Inter', sans-serif; font-weight: 600; font-size: 1.125rem; color: #1b1b21; margin-top: 2rem; margin-bottom: .75rem; }
+  .prose-sy p { font-size: 1.0625rem; line-height: 1.85; color: #454652; margin-bottom: 1.4rem; }
+  .prose-sy ul, .prose-sy ol { margin: 0 0 1.4rem 1.25rem; color: #454652; line-height: 1.85; }
+  .prose-sy li { margin-bottom: .5rem; }
+  .prose-sy a { color: #1a237e; text-decoration: underline; text-underline-offset: 3px; }
+  .prose-sy strong { color: #1b1b21; font-weight: 600; }
+  .prose-sy blockquote { border-left: 3px solid #ffdbd0; padding-left: 1.25rem; margin: 2rem 0; font-family: 'Newsreader', serif; font-style: italic; font-size: 1.25rem; color: #000666; }
+  .prose-sy code { background: #efecf5; padding: .1rem .35rem; border-radius: .25rem; font-size: .9em; }
+  .prose-sy figure { margin: 2.5rem 0; }
+  .prose-sy figcaption { font-family: 'Inter', sans-serif; font-size: .8125rem; color: #767683; margin-top: .75rem; }
+  .prose-sy hr { border: 0; border-top: 1px solid #c6c5d4; opacity: .4; margin: 3rem 0; }
+</style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl border-none">
+  <div class="flex justify-between items-center max-w-7xl mx-auto px-8 h-20">
+    <a href="../index.html" class="font-newsreader font-bold text-2xl tracking-tighter text-indigo-900 no-underline">Seon Yong Lee</a>
+    <div class="hidden md:flex items-center gap-8">
+      <a class="text-slate-600 hover:text-indigo-700 transition-colors" href="../index.html">Home</a>
+      <a class="text-slate-600 hover:text-indigo-700 transition-colors" href="../experience.html">Experience</a>
+      <a class="text-slate-600 hover:text-indigo-700 transition-colors" href="../research.html">Research</a>
+      <a class="text-indigo-900 border-b-2 border-indigo-900 pb-1 font-semibold" href="../blog.html">Blog</a>
+    </div>
+  </div>
+</nav>
+
+<main class="pt-20">
+  <article class="max-w-3xl mx-auto px-8 py-24">
+
+    <a href="../blog.html" class="font-inter text-xs tracking-widest uppercase text-secondary/70 hover:text-indigo-700 transition-colors no-underline inline-flex items-center gap-1 mb-10">
+      <span class="material-symbols-outlined" style="font-size:14px;">arrow_back</span> Blog
+    </a>
+
+    <header class="space-y-6 mb-16">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center px-3 py-1 rounded-full text-[10px] font-semibold tracking-wide" style="background-color:#e0e0ff; color:#000767;">Journal Club</span>
+        <span class="inline-flex items-center px-2 py-1 rounded-full text-[10px] font-medium tracking-wide border border-outline-variant/40 text-secondary/70">EN</span>
+      </div>
+      <h1 class="font-newsreader text-5xl md:text-6xl font-bold tracking-tighter leading-[1.05] text-primary">Can a cell take up NAD&#43; whole?</h1>
+      <p class="font-newsreader italic text-xl text-secondary leading-relaxed">A new paper says the kidney peptide transporter PepT2 carries intact NAD+ across the plasma membrane. The design is careful. The precedent in this corner of metabolism is not.</p>
+      <div class="w-12 h-px bg-outline-variant/30"></div>
+      <p class="font-inter text-xs tracking-widest uppercase text-secondary/60">30 December 2026 · 10 min read</p>
+    </header>
+
+    <div class="prose-sy">
+      <p>This one pairs with this week's Fundamentals post on <a href="2026-12-30-pulling-solutes-uphill.html">how cells pull solutes uphill across a membrane</a>, which covers the proton-coupled transport mechanism the paper leans on.</p>
+
+      <p>A short note on sourcing before anything else. I could not get past the paywall on this paper. Everything below is built from the published abstract, the author list, and the surrounding literature. I have not seen a single figure, a single <em>K</em><sub>m</sub>, or the methods. Where I describe an experiment, I am describing what the abstract says was done, not what I watched the data do. Treat this as a reading of a claim rather than a reading of a result, and discount accordingly.</p>
+
+      <h2>What the paper claims</h2>
+
+      <p>Yao and colleagues report that PepT2 — the proton-coupled oligopeptide transporter encoded by <code>SLC15A2</code>, the one that scavenges di- and tri-peptides out of the kidney filtrate — carries intact NAD<sup>+</sup> across the plasma membrane. They call it a high-affinity NAD<sup>+</sup> transporter, with the qualifier "under stress," and they report a 3.3 Å cryo-EM structure of human PepT2 with NAD<sup>+</sup> bound, caught in an inward-open state (<a href="https://doi.org/10.1016/j.molcel.2026.12.015">DOI</a>).</p>
+
+      <p>The claim is narrow and it is testable, which is what makes it worth an hour. It is also the kind of claim that has gone wrong before in this exact corner of metabolism, which I'll come back to.</p>
+
+      <p>Here is why a transporter for intact NAD<sup>+</sup> would be a change. NAD<sup>+</sup> is a dinucleotide. Two nucleotides, two phosphates in a bridging diester, a net negative charge at physiological pH, and a lot of polar surface. Nothing about it says "crosses a lipid bilayer." The working assumption in the field has been that cells make their NAD<sup>+</sup> internally — the salvage route from nicotinamide through NAMPT and the NMNATs is the main one in mammals — and that extracellular NAD<sup>+</sup> and its mononucleotide precursors get broken down outside the cell before anything is taken up. On that account, feeding an animal NAD<sup>+</sup> or NMN works because ectoenzymes trim the molecule to something smaller that a known transporter already handles. The intact dinucleotide never gets in.</p>
+
+      <p>If PepT2 moves whole NAD<sup>+</sup>, that account is incomplete. Not wrong — the salvage pathway is not in doubt — but incomplete in a way that matters for anyone trying to reason about where supplemented NAD<sup>+</sup> actually ends up. And NAD<sup>+</sup> supplementation is not a small field. Tissue NAD<sup>+</sup> falls with age in rodents and in humans, and that decline has been tied to a long list of age-associated conditions, which is why the molecule has an industry attached to it (<a href="https://doi.org/10.1038/s41580-020-00313-x">DOI</a>).</p>
+
+      <h2>How they say they showed it</h2>
+
+      <p>The abstract lists five lines of work. Taken in order, they read as a reasonably conventional identify-then-validate arc.</p>
+
+      <h3>Finding the gene</h3>
+
+      <p>A genome-wide CRISPR screen. The design is not stated, but for an uptake phenotype the usual shape is to make cells dependent on external NAD<sup>+</sup> — block the internal synthesis route, so the cell either imports or dies — and then ask which gene knockouts kill under that condition. A screen like that is a good way to find a transporter, because it reports on function in a living cell rather than on binding in a tube. It is also a good way to find things that are not transporters: anything that changes the proton gradient, the membrane potential, the surface proteome, or the cell's willingness to die will show up in the same list. The screen nominates a candidate. It does not establish a mechanism.</p>
+
+      <h3>Showing it moves the intact molecule</h3>
+
+      <p>This is the part I most want to see, and the part the abstract is most specific about. They used NAD<sup>+</sup> labelled at specific positions — isotopologs — to follow the molecule. That is the right experiment. Label NAD<sup>+</sup> in two places, on the nicotinamide end and somewhere on the adenine end, and the fate of the two labels tells you whether the molecule arrived whole or arrived in pieces. If the dinucleotide is cleaved outside and only the nicotinamide half is imported, the adenine label does not follow. If both labels land inside in the same ratio they left in, something carried the whole thing.</p>
+
+      <p>They also report a fluorescence-based competition assay showing PepT2 prefers intact NAD<sup>+</sup> over its metabolic precursors. Competition assays are indirect — you are watching one ligand displace another, not watching transport — but a preference for the larger intact molecule over the smaller fragments is the opposite of what you would predict if the real substrate were a breakdown product. That is a useful piece of evidence precisely because it could easily have come out the other way.</p>
+
+      <h3>Showing how it binds</h3>
+
+      <p>A 3.3 Å cryo-EM structure of human PepT2 with NAD<sup>+</sup> in the central site, inward-open. At 3.3 Å you can place a ligand of this size and see the sidechains around it, though the exact conformation of flexible parts of the ligand will be a model as much as a measurement. Inward-open means the binding site is sealed from the outside and open to the cytoplasm, which is the post-translocation state — the molecule has already crossed. Nearly every published structure in this transporter family sits in that same inward-facing state (<a href="https://doi.org/10.1042/BST20180302">DOI</a>), so this is the expected snapshot rather than a surprising one.</p>
+
+      <p>A structure with the ligand in the site is strong evidence that the ligand binds. It is weaker evidence that the ligand is transported. A transporter's binding pocket in this family is famously indiscriminate — the upper estimate for the number of peptides PepT1 and PepT2 will recognize runs into the thousands, and both proteins are routinely co-opted to carry drug molecules that look nothing like peptides. A pocket that promiscuous will bind many things it does not productively move. The structure tells you NAD<sup>+</sup> fits. The isotopolog tracing has to tell you it goes through.</p>
+
+      <h3>Showing it matters in an animal</h3>
+
+      <p>Two in vivo results. Losing the PepT2 orthologs impairs development in <em>C. elegans</em>. And mice lacking it are more susceptible to noise-induced hearing loss.</p>
+
+      <p>The worm result is the kind of phenotype a real metabolic transporter should produce, and worms are a sensible place to look because their NAD<sup>+</sup> biology is tractable. The hearing phenotype is more interesting and more fragile at the same time. Cochlear hair cells are metabolically exposed and known to be sensitive to NAD<sup>+</sup> availability, so the choice is not arbitrary. But it is a long causal chain: no transporter, less imported NAD<sup>+</sup>, lower NAD<sup>+</sup> in a specific cell type, worse survival of acoustic injury. Each link is plausible. The phenotype on its own does not distinguish the transport function from anything else PepT2 does in the kidney, at the blood-brain barrier, or in the inner ear, including its day job of carrying peptides.</p>
+
+      <h2>How much to believe</h2>
+
+      <p>My honest position: the architecture of the evidence is good, and the specific precedent is bad.</p>
+
+      <p>Start with the precedent, since it is the reason to read this one carefully. In 2019 a paper in <em>Nature Metabolism</em> reported that <code>Slc12a8</code> encodes a specific NMN transporter — same metabolic neighbourhood, same shape of claim, knockdown plus isotopic tracing plus a tissue phenotype (<a href="https://doi.org/10.1038/s42255-018-0009-4">DOI</a>). Within months the same journal published a letter from Brenner's group titled "Absence of evidence that Slc12a8 encodes a nicotinamide mononucleotide transporter," followed by a reply from the original authors (<a href="https://doi.org/10.1038/s42255-019-0085-0">DOI</a>, <a href="https://doi.org/10.1038/s42255-019-0086-z">DOI</a>). The original paper also carries an author correction. As far as I can tell the question was never cleanly settled; it was argued and then went quiet. Anyone claiming to have found an NAD-precursor transporter is working in a field that has already produced one contested claim of exactly this type, and the reviewers of this paper will have known that.</p>
+
+      <p>Which is probably why this paper is built the way it is. The structure is the thing the Slc12a8 work did not have. A 3.3 Å reconstruction with density for the ligand in the central site is hard to argue with in the way that a transport assay is easy to argue with. The site-specific isotopologs are also a direct answer to the obvious objection — that the real substrate is a fragment — rather than something you have to infer. Pairing a loss-of-function screen with a structure and with position-resolved tracing covers more of the failure modes than any one of them alone. On design, this is a better-defended claim than its predecessor.</p>
+
+      <p>Now the parts that bother me, all of them visible from the abstract alone.</p>
+
+      <p>"High-affinity NAD<sup>+</sup> transporter under stress" is doing real work in that sentence, and the abstract never says what the affinity is. High-affinity compared to what? If the reported <em>K</em><sub>m</sub> sits far above the NAD<sup>+</sup> concentration found in extracellular fluid, then the transporter is real but the physiology is not, and "under stress" becomes the whole claim rather than a qualifier on it. This is the single number I would look up first and I cannot.</p>
+
+      <p>"Especially when biosynthesis is compromised" has the same problem from the other direction. If the import pathway only carries meaningful flux when NAMPT is inhibited, the finding is about a backup route that opens under pharmacological duress. That is still worth knowing — it would predict that NAD<sup>+</sup> supplementation does more in tissues with compromised synthesis than in healthy ones, which is a testable and useful idea. It is a smaller claim than a reader skimming the title would take away.</p>
+
+      <p>And PepT2 already has a job. It is a peptide transporter, expressed in the kidney and at the blood-brain barrier, with a binding site built to take thousands of different di- and tri-peptides and a long record of being hijacked by prodrugs. When you knock out a protein that promiscuous and see a phenotype, attributing that phenotype to one of its substrates needs more than a knockout. The experiment I'd want is a separation-of-function mutant: a PepT2 that still carries peptides but not NAD<sup>+</sup>, or the reverse. With the structure in hand, they may well have the information to design one. Whether they did it, I can't say.</p>
+
+      <h2>What's still open</h2>
+
+      <p>Where does this matter outside the kidney? PepT2's expression is well mapped, and it is not a ubiquitous protein. If NAD<sup>+</sup> import runs through PepT2, then import is a tissue-restricted capacity, not a general property of cells — which would make the geography of the effect at least as interesting as the mechanism.</p>
+
+      <p>Is the direction right? Transporters in this family run on the proton gradient and are reversible in principle. A protein that imports NAD<sup>+</sup> down a gradient could export it up one in the wrong conditions. Nobody has to have answered this, but someone should ask.</p>
+
+      <p>Does it change what supplementation does? The honest answer is not yet. Showing that a transporter can carry intact NAD<sup>+</sup> in a cell line with its synthesis blocked is several steps removed from showing that oral NAD<sup>+</sup> reaches a tissue as an intact molecule through this route. The paper reportedly positions PepT2 as a therapeutic target. That framing is ahead of the data as the abstract describes them, which is normal for an abstract and still worth naming.</p>
+
+      <p>The claim I'd bet on, at maybe 70%: PepT2 genuinely binds and translocates NAD<sup>+</sup>, and the structure will hold up. The claim I'd bet against, at maybe 30%: that this route carries physiologically meaningful NAD<sup>+</sup> flux in an unstressed animal. Those are compatible, and the gap between them is where the next two years of this story will happen.</p>
+
+      <p>I'll revise this if I get access to the full paper and the numbers say otherwise. If you have read it, I'd like to hear what the <em>K</em><sub>m</sub> is.</p>
+
+      <hr/>
+
+      <h3>Paper discussed</h3>
+      <p>Yao Y, Yang B, Ning Y, et al. Identification of SLC15A2/PepT2 as a membrane transporter for NAD<sup>+</sup> cellular entry. <em>Molecular Cell</em>, 28 December 2026. <a href="https://doi.org/10.1016/j.molcel.2026.12.015">10.1016/j.molcel.2026.12.015</a> · PMID 43250681. Peer-reviewed, not a preprint. Checked against PubMed for retractions and expressions of concern on 30 December 2026; none found. <strong>Read from the abstract only.</strong></p>
+      <p>Background references in this post were retrieved from PubMed and checked for retraction notices at the same time.</p>
+    </div>
+
+    <hr class="mt-20 mb-8 border-0 border-t border-outline-variant/30"/>
+    <p class="font-inter text-xs text-secondary/60 leading-relaxed">
+      Corrections and questions are welcome at <a href="mailto:sylee2793@gmail.com" class="text-indigo-700">sylee2793@gmail.com</a>.
+    </p>
+
+  </article>
+</main>
+
+<footer class="w-full py-12 border-t border-slate-100 bg-surface">
+  <div class="flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto px-8 gap-6">
+    <div class="font-inter text-xs tracking-widest uppercase opacity-70 text-indigo-900">© 2026 Seon Yong Lee. Postdoctoral Researcher, SickKids.</div>
+    <div class="flex gap-8">
+      <a class="font-inter text-xs tracking-widest uppercase text-slate-400 hover:text-indigo-600 transition-colors" href="https://www.linkedin.com/in/seon-yong-lee-4a7b36243/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a class="font-inter text-xs tracking-widest uppercase text-slate-400 hover:text-indigo-600 transition-colors" href="https://scholar.google.ca/citations?hl=en&user=1CzFQ8QAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+      <a class="font-inter text-xs tracking-widest uppercase text-slate-400 hover:text-indigo-600 transition-colors" href="https://github.com/sylee2793" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a class="font-inter text-xs tracking-widest uppercase text-slate-400 hover:text-indigo-600 transition-colors" href="mailto:sylee2793@gmail.com">Email</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
