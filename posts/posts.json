@@ -11,5 +11,30 @@
       "Cell Volume"
     ],
     "url": "posts/2026-12-31-how-cells-know-their-size.html"
+  },
+  {
+    "title": "Can a cell take up NAD+ whole?",
+    "summary": "A new paper says the kidney peptide transporter PepT2 carries intact NAD+ across the plasma membrane. The design is careful. The precedent in this corner of metabolism is not.",
+    "series": "Journal Club",
+    "lang": "en",
+    "date": "2026-12-30",
+    "readingTime": "10 min read",
+    "tags": [
+      "CRISPR",
+      "Methods"
+    ],
+    "url": "posts/2026-12-30-nad-plus-transporter-pept2.html"
+  },
+  {
+    "title": "Pulling solutes uphill",
+    "summary": "Diffusion only runs downhill, yet cells concentrate nutrients against a gradient. The trick is two gates that are never open at the same time.",
+    "series": "Fundamentals",
+    "lang": "en",
+    "date": "2026-12-30",
+    "readingTime": "7 min read",
+    "tags": [
+      "Methods"
+    ],
+    "url": "posts/2026-12-30-pulling-solutes-uphill.html"
   }
 ]
